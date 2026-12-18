@@ -15,7 +15,7 @@ Please include:
 
 Never include real payer data, card numbers, tokens or merchant keys. Use dummy values.
 
-SYNQT acknowledges reports within a few working days and keeps you informed while we investigate and fix the issue.
+Synqt acknowledges reports within a few working days and keeps you informed while we investigate and fix the issue.
 
 ## Supported versions
 
