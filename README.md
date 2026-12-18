@@ -45,11 +45,11 @@ There are three stacks: Core alone, Core with UI, and Core with UI and Card. Eve
 
 ## Install
 
-- **Xcode:** **File > Add Package Dependencies**, enter `https://github.com/synqt-pay/synqt-ios-core.git`, choose **Up to Next Minor Version** from `0.1.0`, and add the `SynqtCore` library to your app target.
+- **Xcode:** **File > Add Package Dependencies**, enter `https://github.com/synqt-pay/synqt-ios-core.git`, choose **Up to Next Minor Version** from `0.3.1`, and add the `SynqtCore` library to your app target.
 - **Package.swift:**
 
 ```swift
-dependencies: [.package(url: "https://github.com/synqt-pay/synqt-ios-core.git", .upToNextMinor(from: "0.1.0"))],
+dependencies: [.package(url: "https://github.com/synqt-pay/synqt-ios-core.git", .upToNextMinor(from: "0.3.1"))],
 targets: [.target(name: "App", dependencies: [.product(name: "SynqtCore", package: "synqt-ios-core")])]
 ```
 
